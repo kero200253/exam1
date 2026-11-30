@@ -923,9 +923,14 @@ p, span, a, button, input, select, textarea, label {
 }
 
 /* sec 9 */
+
+.bg-dp {
+  background-color: #58158f;
+}
+
 .icon-9 {
-  width: 40px;
-  height: 40px;
+  width: 45px;
+  height: 45px;
   background-color: rgba(255, 255, 255, 0.1);
   color: #ffffff;
   display: flex;
@@ -938,6 +943,16 @@ p, span, a, button, input, select, textarea, label {
 
 .icon-9:hover {
   background-color: rgb(145, 24, 251);
+}
+
+.footer-top {
+  min-height: 80px;
+}
+
+.footer-line {
+  border-color: rgba(255, 255, 255, 0.2);
+  margin-top: 20px;
+  margin-bottom: 30px;
 }
 
 /* sec 10 */
