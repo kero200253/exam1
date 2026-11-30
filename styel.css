@@ -1,14 +1,16 @@
 /* Navbar 1 */
+
+
 .im_1 img {
   width: 60px;
   height: 60px;
 }
 
 .s-font-m {
-  font-size:16px;
+  font-size: 16px;
 }
 
-.s-font-s{
+.s-font-s {
   font-size: small;
 }
 
@@ -52,6 +54,29 @@
   height: 40px;
 }
 
+body {
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+#home,
+#Services,
+#Testimonials,
+#FAQ,
+#Contact {
+  scroll-margin-top: 100px;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, span, a, button, input, select, textarea, label {
+  font-family: "Poppins", sans-serif;
+}
+
 .navbar .dropdown-toggle::after {
   display: none !important;
 }
@@ -74,32 +99,38 @@
   outline: none !important;
   box-shadow: none !important;
   border: none !important;
+  background: transparent !important;
   transition: color 0.25s ease !important;
 }
 
 .navbar-nav .nav-link:hover,
-.navbar-nav .nav-link:focus,
-.navbar-nav .show > .nav-link {
+.navbar-nav .nav-item.show > .nav-link,
+.navbar-nav .nav-link.active {
   color: rgb(127, 34, 254) !important;
 }
 
 .navbar-nav .nav-link::before {
-  content: "" !important;
-  position: absolute !important;
-  left: 0 !important;
-  bottom: 0 !important;
-  width: 100% !important;
-  height: 2px !important;
-  background-color: rgb(127, 34, 254) !important;
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: rgb(127, 34, 254);
   transform: scaleX(0);
-  transform-origin: left center !important;
-  transition: transform 0.3s ease-in-out !important;
+  transform-origin: left center;
+  transition: transform 0.3s ease-in-out;
 }
 
 .navbar-nav .nav-link:hover::before,
-.navbar-nav .nav-link:focus::before,
-.navbar-nav .show > .nav-link::before {
-  transform: scaleX(1) !important;
+.navbar-nav .nav-item.show > .nav-link::before,
+.navbar-nav .nav-link.active::before {
+  transform: scaleX(1);
+}
+
+.navbar-nav .nav-link:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
 }
 
 .res-card {
@@ -170,16 +201,6 @@
 
 .res-green:hover .fw-bold.text-dark {
   color: rgb(22, 163, 74) !important;
-}
-
-body{
-  overflow-x: clip;
-}
-
-body,
-h1, h2, h3, h4, h5, h6,
-p, span, a, button, input, select, textarea, label {
-  font-family: "Poppins", sans-serif;
 }
 
 .navbar-nav .nav-item.dropdown {
